@@ -71,16 +71,17 @@
 #
 #       {"name": "나만의 프레임", "style": "돌기", "colors": ["#ff2d92", "#7a3cff"], "speed": 3},
 #
+# {"name": "오로라", "style": "돌기", "colors": ["#22e6a8", "#1fc8ff", "#6a6bff", "#c05cff", "#ff5fb0", "#6a6bff"], "speed": 2},
+# {"name": "골드", "style": "돌기", "colors": ["#b07d1a", "#ffd35a", "#fff6d0", "#ffc933", "#9a6a12"], "speed": 2},
+# {"name": "체리", "style": "돌기", "colors": ["#ff2d55", "#ff9ecb"], "speed": 3},
+# {"name": "선셋", "style": "돌기", "colors": ["#ff3b30", "#ff9500", "#ffd60a", "#ff2d92", "#7a3cff"], "speed": 2},
+#
 # ══════════════════════════════════════════════════════════════
 
 [
   # ── 시그니처 ──
-  {"name": "블루 네온", "style": "질주", "colors": ["#0a84ff", "#39b6ff", "#e8f8ff"], "speed": 3},
-  {"name": "오로라", "style": "돌기", "colors": ["#22e6a8", "#1fc8ff", "#6a6bff", "#c05cff", "#ff5fb0", "#6a6bff"], "speed": 2},
-  {"name": "골드", "style": "돌기", "colors": ["#b07d1a", "#ffd35a", "#fff6d0", "#ffc933", "#9a6a12"], "speed": 2},
+{"name": "+premium", "style": "질주", "colors": ["#0a84ff", "#39b6ff", "#e8f8ff"], "speed": 3},
 
   # ── 색을 섞은 프레임 ──
-  {"name": "체리", "style": "돌기", "colors": ["#ff2d55", "#ff9ecb"], "speed": 3},
-  {"name": "선셋", "style": "돌기", "colors": ["#ff3b30", "#ff9500", "#ffd60a", "#ff2d92", "#7a3cff"], "speed": 2},
-  {"name": "솜사탕", "style": "숨쉬기", "colors": ["#ff8ad8", "#8ad8ff"], "speed": 3},
+{"name": "Lovely", "style": "숨쉬기", "colors": ["#ff8ad8", "#8ad8ff"], "speed": 3},
 ]
