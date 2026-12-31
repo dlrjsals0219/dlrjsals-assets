@@ -1,8 +1,8 @@
 [
   {"name": "카드1", "file": "card-1.gif"},
   {"name": "카드2", "file": "card-2.gif"},
-  {"name": "카드3", "file": "card-1.gif"},
-  {"name": "카드4", "file": "card-2.gif"},
-  {"name": "카드5", "file": "card-1.gif"},
-  {"name": "카드6", "file": "card-2.gif"},
+  {"name": "카드3", "file": "card-3.gif"},
+  {"name": "카드4", "file": "card-4.gif"},
+  {"name": "카드5", "file": "card-5.gif"},
+  {"name": "카드6", "file": "card-6.gif"},
 ]
