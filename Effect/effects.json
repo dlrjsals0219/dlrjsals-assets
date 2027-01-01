@@ -1,0 +1,17 @@
+[
+  {"name": "없음", "value": ""},
+  {"name": "박쥐 (bats)", "value": "bats"},
+  {"name": "먼지 (blizzard)", "value": "blizzard"},
+  {"name": "거품 (bubbles)", "value": "bubbles"},
+  {"name": "사탕 (candy)", "value": "candy"},
+  {"name": "카드 (cards)", "value": "cards"},
+  {"name": "전기 (electric)", "value": "electric"},
+  {"name": "불꽃 (fireflies)", "value": "fireflies"},
+  {"name": "눈꽃 (snowfall)", "value": "snowfall"},
+  {"name": "안개 (flame)", "value": "flame"},
+  {"name": "유령 (ghosts)", "value": "ghosts"},
+  {"name": "하트 (hearts)", "value": "hearts"},
+  {"name": "꽃잎 (petals)", "value": "petals"},
+  {"name": "별빛 (starfall)", "value": "starfall"},
+  {"name": "햇살 (sunbeams)", "value": "sunbeams"}
+]

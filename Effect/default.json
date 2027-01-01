@@ -1,0 +1,14 @@
+{
+  "style": [
+    "cosmeticsystem:0;instanceid:;color:(R=0.863157,G=0.412543,B=0.262251,A=1.000000);fx:;hiddenparts:;definitionid:;type:Skin;decal:",
+    "cosmeticsystem:0;instanceid:;color:(R=0.094118,G=0.066667,B=0.047059,A=1.000000);fx:;hiddenparts:;definitionid:3;type:Hat;decal:",
+    "cosmeticsystem:0;instanceid:;color:(R=0.325490,G=0.141176,B=0.086275,A=1.000000);fx:;hiddenparts:;definitionid:6;type:Hair;decal:",
+    "cosmeticsystem:0;instanceid:;color:3;fx:;hiddenparts:;definitionid:0;type:Clothes;decal:",
+    "cosmeticsystem:0;instanceid:;color:0;fx:;hiddenparts:;definitionid:0;type:Backpack;decal:",
+    "cosmeticsystem:0;instanceid:;color:;fx:;hiddenparts:;definitionid:0;type:Face;decal:",
+    "cosmeticsystem:0;instanceid:;color:(R=0.200000,G=0.200000,B=1.000000,A=1.000000);fx:;hiddenparts:;definitionid:;type:Name;decal:",
+    "cosmeticsystem:0;instanceid:;color:;fx:;hiddenparts:;definitionid:;type:Pet;decal:",
+    "cosmeticsystem:0;instanceid:;color:;fx:;hiddenparts:;definitionid:;type:PetClothes;decal:"
+  ],
+  "gestures": ["337", "338", "339", "340", "341", "342"]
+}
